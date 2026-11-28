@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student frontend developer portfolio.">
+  <title>Maitri Arya | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#home">MAITRI<span>ARYA.</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a class="nav-contact" href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Maitri Arya<span>.</span></h1>
+        <h2>Frontend Development Student</h2>
+        <p class="lead">I enjoy turning ideas into clean, simple and user-friendly websites. I'm learning by building projects and improving a little every day.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore my work</a><a class="button secondary" href="#contact">Get in touch</a></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative initials illustration"><div class="orb"></div><div class="initials">MA</div><span class="float-tag">HTML · CSS · JS</span></div>
+    </section>
+    <section class="section about" id="about">
+      <p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious mind.<br><em>Creative builder.</em></h2>
+      <p>I'm a BCA student interested in frontend development. I like learning how websites work, experimenting with layouts and creating experiences that are easy to use. This portfolio is a small showcase of my learning journey.</p>
+    </section>
+    <section class="section skills" id="skills">
+      <p class="eyebrow">WHAT I'M LEARNING</p><h2>My skills</h2>
+      <div class="skill-grid">
+        <article><span>01</span><h3>HTML</h3><p>Building the structure of web pages.</p></article>
+        <article><span>02</span><h3>CSS</h3><p>Styling layouts, colours and responsive pages.</p></article>
+        <article><span>03</span><h3>JavaScript</h3><p>Adding interactions and useful behaviour.</p></article>
+        <article><span>04</span><h3>VS Code</h3><p>Writing, organising and testing code.</p></article>
+      </div>
+    </section>
+    <section class="section projects" id="projects">
+      <p class="eyebrow">SOME THINGS I'VE BUILT</p><h2>Featured projects</h2>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-visual gallery-visual">01</div><div class="project-info"><p>HTML · CSS · JAVASCRIPT</p><h3>Image Gallery</h3><span>A responsive photo gallery with a lightbox and image navigation.</span></div></article>
+        <article class="project-card"><div class="project-visual portfolio-visual">02</div><div class="project-info"><p>HTML · CSS · JAVASCRIPT</p><h3>Personal Portfolio</h3><span>A simple website to introduce myself and share my work.</span></div></article>
+      </div>
+    </section>
+    <section class="section contact" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p><h2>Have a project in mind?</h2>
+      <p>I'd be happy to connect, learn and collaborate.</p>
+      <a class="button primary" href="mailto:your.email@example.com">Email me</a>
+      <p class="edit-note">Remember to replace the sample name and email with your own details.</p>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> Maitri Arya</span><span>Designed & built with care.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
